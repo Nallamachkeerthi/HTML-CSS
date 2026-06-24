@@ -1,0 +1,26 @@
+/*selector{
+property:values;
+}*/
+h1{
+    color:blue;
+}
+
+.para{
+    border-style:solid;
+    border-width:10px;
+    border-color:blue;
+    border: 10px solid blue;
+
+    width:50%;
+    text-align:left;
+    text-align:right;
+    text-align:center;
+    text-align:justify;
+    
+    padding:20px;
+
+    margin:100px;
+
+
+}
+

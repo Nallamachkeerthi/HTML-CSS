@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: sans-serif;
+}
+
+:root {
+    --primary-color: #FF5201;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    padding: .5em;
+    background: var(--primary-color);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    padding: .5em 1.5em;
+    border-radius: 10px;
+}
+
+.navbar > a {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 1em;
+}
+
+.navbar nav .get-app {
+    border: 1px solid white;
+}
+
+.navbar nav a:last-child {
+    background: black;
+}
+
+
+section.hero {
+    background: var(--primary-color);
+    height: 80vh;
+    h1 {
+        font-size: 50px;
+        width: 50%;
+        text-align: center;
+        margin: auto;
+        color: white;
+    }
+
+    .input-fields {
+        display: flex;
+        align-items: center;
+        gap: 1em;
+        width: 60%;
+        margin: 3em auto;
+    }
+    input{
+        width: 100%;
+        
+    }
+
+
+
+    
